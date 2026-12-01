@@ -15,11 +15,12 @@ try
     Console.ResetColor();
     await Task.Delay(1000);
     Console.Write("Number(1/3): ");
-    var number1=Convert.ToInt32(Console.ReadLine());
+    var number1=Convert.ToDouble(Console.ReadLine());
     Console.Write("Number(2/3): ");
-    var number2=Convert.ToInt32(Console.ReadLine());
+    var number2=Convert.ToDouble(Console.ReadLine());
     Console.Write("Number(3/3): ");
-    var number3=Convert.ToInt32(Console.ReadLine());
+    var number3=Convert.ToDouble(Console.ReadLine());
+    //Int32 changed to the Double
     if(number1>=number2)
     {
         if(number1>=number3)
